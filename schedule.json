@@ -1,0 +1,142 @@
+[
+ {
+  "id": "01",
+  "date": "2026-12-27",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "شحال من زبون راح خاطر الجواب جا متأخّر؟ ابعث «موقع» في الخاص.",
+  "files": [
+   "media/01-reel.mp4"
+  ]
+ },
+ {
+  "id": "02",
+  "date": "2026-12-28",
+  "time": "19:30 Africa/Algiers",
+  "type": "carousel",
+  "caption": "5 علامات بلي مشروعك يحتاج موقع. شحال لقيت فيك؟",
+  "files": [
+   "media/02-post-1.jpg",
+   "media/02-post-2.jpg",
+   "media/02-post-3.jpg",
+   "media/02-post-4.jpg",
+   "media/02-post-5.jpg",
+   "media/02-post-6.jpg",
+   "media/02-post-7.jpg"
+  ]
+ },
+ {
+  "id": "03",
+  "date": "2026-12-29",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "It's 3 AM. Is your shop still open? DM us \"SITE\".",
+  "files": [
+   "media/03-reel.mp4"
+  ]
+ },
+ {
+  "id": "04",
+  "date": "2026-12-30",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "عندك مدرسة ولا مركز تكوين؟ ابعث «مدرسة» في الخاص.",
+  "files": [
+   "media/04-reel.mp4"
+  ]
+ },
+ {
+  "id": "05",
+  "date": "2026-12-31",
+  "time": "19:30 Africa/Algiers",
+  "type": "carousel",
+  "caption": "من أعمالنا: متجر، مطعم، ومنصة تعليمية. واش عجبك كثر؟",
+  "files": [
+   "media/05-post-1.jpg",
+   "media/05-post-2.jpg",
+   "media/05-post-3.jpg",
+   "media/05-post-4.jpg",
+   "media/05-post-5.jpg"
+  ]
+ },
+ {
+  "id": "06",
+  "date": "2027-01-02",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "3 حوايج يهرّبو الزبون. أي وحدة كاينة في صفحتك؟",
+  "files": [
+   "media/06-reel.mp4"
+  ]
+ },
+ {
+  "id": "07",
+  "date": "2027-01-03",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "Vos clients vous cherchent. Vous trouvent-ils ? Envoyez « SITE » en MP.",
+  "files": [
+   "media/07-reel.mp4"
+  ]
+ },
+ {
+  "id": "08",
+  "date": "2027-01-04",
+  "time": "19:30 Africa/Algiers",
+  "type": "carousel",
+  "caption": "Votre site répond-il à ces 4 questions ? Enregistrez ce post.",
+  "files": [
+   "media/08-post-1.jpg",
+   "media/08-post-2.jpg",
+   "media/08-post-3.jpg",
+   "media/08-post-4.jpg",
+   "media/08-post-5.jpg",
+   "media/08-post-6.jpg"
+  ]
+ },
+ {
+  "id": "09",
+  "date": "2027-01-05",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "إنستغرام أم موقع إلكتروني؟ شاركنا رأيك.",
+  "files": [
+   "media/09-reel.mp4"
+  ]
+ },
+ {
+  "id": "10",
+  "date": "2027-01-06",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "من الفكرة حتى للإطلاق: هكذا نخدمو. ابعث «موقع» في الخاص.",
+  "files": [
+   "media/10-reel.mp4"
+  ]
+ },
+ {
+  "id": "11",
+  "date": "2027-01-07",
+  "time": "19:30 Africa/Algiers",
+  "type": "carousel",
+  "caption": "أسئلة يسقسيوها الناس قبل ما يديرو موقع. عندك سؤال آخر؟",
+  "files": [
+   "media/11-post-1.jpg",
+   "media/11-post-2.jpg",
+   "media/11-post-3.jpg",
+   "media/11-post-4.jpg",
+   "media/11-post-5.jpg",
+   "media/11-post-6.jpg"
+  ]
+ },
+ {
+  "id": "12",
+  "date": "2027-01-09",
+  "time": "19:30 Africa/Algiers",
+  "type": "reel",
+  "caption": "دير التيست وابعثلنا رابط صفحتك، نقولولك واش لازم تبدّل. باطل.",
+  "files": [
+   "media/12-reel.mp4"
+  ]
+ }
+]
